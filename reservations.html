@@ -1,0 +1,56 @@
+
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Reservations — Malindi</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container">
+      <a class="brand" href="index.html">Malindi</a>
+      <button id="nav-toggle-6" class="nav-toggle" aria-label="Toggle navigation">☰</button>
+      <nav id="nav-6" class="nav">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="menu.html">Menu</a>
+        <a href="buffet.html">Buffet</a>
+        <a href="gallery.html">Gallery</a>
+        <a href="reservations.html" class="cta">Reserve</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container content">
+    <h1>Reserve a Table</h1>
+    <p>Use the form below to request a reservation. You'll receive a confirmation by email (we aim to reply within 24 hours).</p>
+
+    <!-- Replace the action URL with your Formspree endpoint -->
+    <form class="reservation-form" action="https://formspree.io/f/your-form-id" method="POST">
+      <label>Name <input type="text" name="name" required></label>
+      <label>Email <input type="email" name="_replyto" required></label>
+      <label>Phone <input type="tel" name="phone"></label>
+      <label>Date <input type="date" name="date" required></label>
+      <label>Time <input type="time" name="time" required></label>
+      <br>
+      <label>Guests <input type="number" name="guests" min="1" max="20" value="2" required></label>
+      <label>Notes <textarea name="message" rows="4" placeholder="Any special requests"></textarea></label>
+      <button class="btn" type="submit">Send Reservation</button>
+    </form>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div>© Malindi — Mediterranean Beachfront</div>
+      <div class="socials">
+        <a href="#" aria-label="Instagram">Instagram</a> · <a href="#" aria-label="Facebook">Facebook</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
